@@ -252,6 +252,7 @@ See [CHANGELOG](https://github.com/BenRogersWPG/WebSearch/blob/master/CHANGELOG.
 * **Unique Identifier:** BenRogersWPG.websearchengine
 * **Install URL:** [https://marketplace.visualstudio.com/items?itemName=BenRogersWPG.websearchengine](https://marketplace.visualstudio.com/items?itemName=BenRogersWPG.websearchengine)
 * **Project URL:** [https://github.com/BenRogersWPG/WebSearch](https://github.com/BenRogersWPG/WebSearch)
+* **Pages URL:** [https://benrogerswpg.github.io/WebSearch/](https://benrogerswpg.github.io/WebSearch/)
 * [![marketplace rating](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2FBenRogersWPG%2FWebSearch%2Fmaster%2FREADME.md&search=Average%20Rating%3A%5C*%5C*%20(%5B%5Cd.%5D%2B)&replace=%241&label=Marketplace%20rating)](https://marketplace.visualstudio.com/items?itemName=BenRogersWPG.websearchengine&ssr=false#review-details)
 
 * [![code checks](https://img.shields.io/github/check-runs/BenRogersWPG/WebSearch/master)](https://github.com/BenRogersWPG/WebSearch)
