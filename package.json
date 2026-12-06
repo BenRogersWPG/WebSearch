@@ -1,9 +1,9 @@
 {
 	"name": "websearchengine",
 	"displayName": "Web Search",
-	"icon": "images/icon.webp",
+	"icon": "images/icon.png",
 	"description": "Search the web directly from inside VSCode on your favorite search engines / websites (add as many as you like, customizable in settings like Google Chrome / Edge)",
-	"version": "7.0.6",
+	"version": "7.0.7",
 	"publisher": "BenRogersWPG",
 	"author": {
 		"name": "Ben Rogers"
@@ -425,15 +425,15 @@
 	"devDependencies": {
 		"@types/glob": "^9.0.0",
 		"@types/mocha": "^10.0.10",
-		"@types/node": "^26.6.3",
+		"@types/node": "^26.6.6",
 		"@types/sinon": "^22.0.0",
-		"@types/vscode": "^1.120.0",
-		"@typescript-eslint/eslint-plugin": "^8.72.2",
+		"@types/vscode": "^1.146.0",
+		"@typescript-eslint/eslint-plugin": "^8.74.0",
 		"@typescript-eslint/parser": "^8.70.1",
 		"@vscode/test-electron": "^3.1.0",
 		"@vscode/vsce": "^4.1.1",
-		"eslint": "^10.15.0",
-		"mocha": "^12.0.3",
+		"eslint": "^10.16.0",
+		"mocha": "^11.8.0",
 		"path-browserify": "^1.0.1",
 		"process": "^0.11.10",
 		"ts-loader": "^9.6.2",
@@ -446,6 +446,6 @@
 	"dependencies": {
 		"@swc/helpers": "^0.5.21",
 		"google-suggestions-benrogerswpg": "github:BenRogersWPG/google-suggestions-benrogerswpg",
-		"open": "^8.4.2"
+		"open": "^11.0.4"
 	}
 }
