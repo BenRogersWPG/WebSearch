@@ -2,7 +2,7 @@
 
 This extension allows you to search the web in your favorite search engines / websites (editable in extension settings), getting input either from selected text or direct entry in the extension's search bar.
 
-![Animation demonstrating the extension's autocomplete search bar, showing suggestions as a search query is typed, "typescript en" completes to "typescript enum to array" and opens it on Stack Overflow](images/web-search-suggest-autocomplete.gif)
+![Animation demonstrating the extension's autocomplete search bar, showing suggestions as a search query is typed, "typescript en" completes to "typescript enum to array" and opens it on Stack Overflow](https://raw.githubusercontent.com/BenRogersWPG/WebSearch/master/images/web-search-suggest-autocomplete.gif)
 
 ## Features ✨
 
@@ -20,7 +20,7 @@ This extension allows you to search the web in your favorite search engines / we
 - Option to allow appending your own query when performing a search using selected text
 - **NEW** Option to keep the search bar open, even if it loses focus
 - Lots of extension Settings for your own customizations (choose literally any website with a search feature)
-![Animation of adding a new search engine to the Web Search extension using the extension settings, then performing a search using the new search engine](images/web-search-add-any-site.gif)
+![Animation of adding a new search engine to the Web Search extension using the extension settings, then performing a search using the new search engine](https://raw.githubusercontent.com/BenRogersWPG/WebSearch/master/images/web-search-add-any-site.gif)
 
 ## How To Use 👇
 
@@ -52,7 +52,7 @@ You can utilize the extension in many different ways:
 2. Open the Command Palette and select the "Web Search" item from the dropdown menu
 3. Select the search engine you want to use (add more in the extension settings)
 
-![A screenshot of the web Search submenu, displaying the various options to search selected text - all of which can be edited or add your own](images/web-search-submenu.webp)
+![A screenshot of the web Search submenu, displaying the various options to search selected text - all of which can be edited or add your own](https://raw.githubusercontent.com/BenRogersWPG/WebSearch/master/images/web-search-submenu.webp)
 
 ## Extension Settings ⚙️
 
@@ -62,7 +62,7 @@ Search engines to use for the Web Search extension. Replace the query with `%s`,
 
 Use the extension settings to manage the search engines easily by pressing the **Add Item** button (shown below).
 
-![A screenshot of the extension's custom search engine settings, modeled after Google Chrome's search engine settings, allowing you to customize your own experience by adding/removing/editing entries. The screenshot displays many search engines entered into the list and also features a large blue button at the bottom labelled 'Add Item'](images/web-search-engine-setting.webp)
+![A screenshot of the extension's custom search engine settings, modeled after Google Chrome's search engine settings, allowing you to customize your own experience by adding/removing/editing entries. The screenshot displays many search engines entered into the list and also features a large blue button at the bottom labelled 'Add Item'](https://raw.githubusercontent.com/BenRogersWPG/WebSearch/master/images/web-search-engine-setting.webp)
 
 #### How to get Your Own Search Engine URLs:
 
@@ -92,7 +92,7 @@ Want to run the selected URL on Google's PageSpeed Insights for search engine op
 
 Allows the user to enable or disable the right click context menu. Set to `true` to enable, `false` to disable.
 
-![A screenshot showing a bunch of code in the text editor of VS Code with the text 'node' selected and a context menu beside it with the text 'web search selected text' highlighted](images/web-search-context-menu.webp)
+![A screenshot showing a bunch of code in the text editor of VS Code with the text 'node' selected and a context menu beside it with the text 'web search selected text' highlighted](https://raw.githubusercontent.com/BenRogersWPG/WebSearch/master/images/web-search-context-menu.webp)
 
 ### `webSearch.allowManualSearch`
 
@@ -206,7 +206,7 @@ This setting will allow you to open search results in the integrated browser ins
 - ~~Fix unit test system~~
 - ~~Write more tests~~
 
-![Screenshot example of Web Search being used on a code snippet for the selected text of 'axios', also displaying the search results page of running the extension from Google](images/web-search.webp)
+![Screenshot example of Web Search being used on a code snippet for the selected text of 'axios', also displaying the search results page of running the extension from Google](https://raw.githubusercontent.com/BenRogersWPG/WebSearch/master/images/web-search.webp)
 
 ## Waiting on API Updates ⌛
 
