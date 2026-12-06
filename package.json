@@ -3,7 +3,7 @@
 	"displayName": "Web Search",
 	"icon": "images/icon.png",
 	"description": "Search the web directly from inside VSCode on your favorite search engines / websites (add as many as you like, customizable in settings like Google Chrome / Edge)",
-	"version": "7.0.7",
+	"version": "7.0.8",
 	"publisher": "BenRogersWPG",
 	"author": {
 		"name": "Ben Rogers"
@@ -427,7 +427,7 @@
 		"@types/mocha": "^10.0.10",
 		"@types/node": "^26.6.6",
 		"@types/sinon": "^22.0.0",
-		"@types/vscode": "^1.146.0",
+		"@types/vscode": "^1.120.0",
 		"@typescript-eslint/eslint-plugin": "^8.74.0",
 		"@typescript-eslint/parser": "^8.70.1",
 		"@vscode/test-electron": "^3.1.0",
@@ -446,6 +446,6 @@
 	"dependencies": {
 		"@swc/helpers": "^0.5.21",
 		"google-suggestions-benrogerswpg": "github:BenRogersWPG/google-suggestions-benrogerswpg",
-		"open": "^11.0.4"
+		"open": "^8.4.2"
 	}
 }

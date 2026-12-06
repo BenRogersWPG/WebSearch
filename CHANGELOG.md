@@ -1,4 +1,15 @@
 # Changelog
+## \[7.0.8] (2026-12-06)
+### Features
+* If the integrated browser is enabled, the extension will not display a notification anymore. This is because the notification would pause the integrated browser until the notification is dismissed. This was a poor user experience, so the notification has been removed. It used to say" *Paused due to Notification. Dismiss the notification to continue using the browser.*
+
+### Documentation
+* Updated image links in the Readme to be direct links instead of relative. Relative links were causing issues when the extension was being displayed in the VS Code for the Web extensions marketplace detail.
+
+### House Keeping
+* Tested on VS Code 1.149 🧪
+* Updated a few dependencies
+
 ## \[7.0.7] (2026-11-27)
 ### House Keeping
 * Tested on VS Code 1.148 🧪
