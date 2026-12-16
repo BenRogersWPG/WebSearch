@@ -260,6 +260,8 @@ export async function performWebSearch(demo: boolean = false) {
  * @param {boolean} defaultSearch - If the user wishes to use the default list of search engines
  * @param {Number} messageLevelsInt - The enum value of the user's preferred notification level*/
 export async function searchText(query: string, demo: boolean, defaultSearch: boolean, messageLevelsInt: number) {
+	const openInIntegratedBrowser: boolean = vscode.workspace.getConfiguration('webSearch').get('openInIntegratedBrowser')!;
+
 	// Retrieve the extension's search engine configuration from the user settings:
 	const searchEngineOld: string = vscode.workspace.getConfiguration('webSearch').get('searchEngine')!; // Deprecated, will be removed in future versions
 
@@ -342,7 +344,7 @@ export async function searchText(query: string, demo: boolean, defaultSearch: bo
 	// If more than one item is in the list, display the list in a quick pick list, otherwise, just run the search in the single search engine:
 	if (items.length > 1) {
 		// If demo mode is enabled, display a message to the user:
-		if (demo) { vscode.window.showInformationMessage(`Select the search engine to use from the list above.`); }
+		if (demo && !openInIntegratedBrowser) { vscode.window.showInformationMessage(`Select the search engine to use from the list above.`); }
 
 		// Use await to wait for the user to select an item from the list:
 		selectedSearchEngine = await vscode.window.showQuickPick(items, {
@@ -398,19 +400,16 @@ export async function searchText(query: string, demo: boolean, defaultSearch: bo
 		// Perform a string replacement to replace the %s placeholder of the search engine with the $text search query:
 		searchUrl = searchUrl.replace(/%s/g, query ? query : "");
 
-		// Get the setting for opening in integrated browser:
-		const openInIntegratedBrowser: boolean = vscode.workspace.getConfiguration('webSearch').get('openInIntegratedBrowser')!;
-
 		// Open the URL in the integrated browser if enabled, otherwise use the default browser:
 		if (openInIntegratedBrowser) {
-			vscode.commands.executeCommand('simpleBrowser.api.open', searchUrl);
+			await vscode.commands.executeCommand('simpleBrowser.api.open', searchUrl);
 		} else {
 			// Use built in browser if on web, otherwise use native OS browser:
-			vscode.env.uiKind === vscode.UIKind.Web ? vscode.env.openExternal(vscode.Uri.parse(searchUrl!)) : await open(searchUrl!);
+			vscode.env.uiKind === vscode.UIKind.Web ? await vscode.env.openExternal(vscode.Uri.parse(searchUrl!)) : await open(searchUrl!);
 		}
 
 		// Display to the user what action is being taken and on what search engine:
-		if (messageLevelsInt < 2) {
+		if (messageLevelsInt < 2 && !openInIntegratedBrowser) {
 			directSearch ? vscode.window.showInformationMessage(`Only one search engine exists, so searching ${selectedSearchEngine?.label ? selectedSearchEngine?.label : "web"} directly for: ${query}. \nFeel free to add more search engines in the settings.`) : vscode.window.showInformationMessage(`Searching ${selectedSearchEngine?.label ? selectedSearchEngine?.label : "web"} for: ${query}`); // FUTURE: Add button to this information message to add more?
 		}
 	}
