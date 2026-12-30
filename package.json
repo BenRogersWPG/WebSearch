@@ -428,7 +428,7 @@
 		"@types/node": "^26.6.6",
 		"@types/sinon": "^22.0.0",
 		"@types/vscode": "^1.150.0",
-		"@typescript-eslint/eslint-plugin": "^8.76.0",
+		"@typescript-eslint/eslint-plugin": "^8.77.0",
 		"@typescript-eslint/parser": "^8.77.0",
 		"@vscode/test-electron": "^4.0.0",
 		"@vscode/vsce": "^4.1.1",
